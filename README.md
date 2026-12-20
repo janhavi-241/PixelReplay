@@ -4,13 +4,7 @@ PixelReplay is a vanilla HTML, CSS, and JavaScript 16x16 pixel art studio. It su
 
 ## Run
 
-Open `index.html` in a browser, or serve the folder with any static server:
-
-```bash
-python -m http.server 8000
-```
-
-Then visit `http://localhost:8000`.
+Visit `https://pixelreplay-gilt.vercel.app/`.
 
 ## Controls
 
@@ -23,7 +17,24 @@ Then visit `http://localhost:8000`.
 
 ## Screenshot
 
-![PixelReplay interface](screenshot.png)
+### 1. PixelReplay interface
+![PixelReplay interface](screenshots/0.png)
+
+### 2. Brush
+![Brush](screenshots/1.png)
+
+### 3. Undo
+![Undo](screenshots/2.png)
+
+### 4. Redo
+![Redo](screenshots/3.png)
+
+### 5. Board Clear
+![Board Clear](screenshots/4.png)
+
+### 6. Replaying
+![Replaying](screenshots/5.png)
+
 
 ## Implementation answers
 
