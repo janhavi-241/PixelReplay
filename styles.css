@@ -383,3 +383,84 @@ kbd {
     grid-row: 3;
   }
 }
+
+@media (max-height: 600px) and (min-width: 621px) {
+  .app-shell {
+    padding: 8px 0;
+  }
+
+  .topbar {
+    align-items: center;
+    margin-bottom: 6px;
+  }
+
+  h1 {
+    font-size: 1.35rem;
+  }
+
+  .eyebrow {
+    display: none;
+  }
+
+  .studio {
+    gap: 8px;
+  }
+
+  .toolbar,
+  .replay-panel {
+    padding: 8px;
+  }
+
+  .canvas-panel {
+    padding: 6px;
+  }
+
+  .tool-group + .tool-group {
+    margin-top: 8px;
+    padding-top: 8px;
+  }
+
+  .tool-group h2,
+  .speed-control legend {
+    margin-bottom: 6px;
+  }
+
+  .tool-buttons {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .tool-button {
+    min-height: 32px;
+    padding: 5px 7px;
+  }
+
+  .palette {
+    gap: 4px;
+  }
+
+  .custom-color {
+    margin-top: 6px;
+  }
+
+  .custom-color input {
+    height: 26px;
+  }
+
+  .history-buttons button,
+  .primary-button,
+  .danger-button {
+    min-height: 32px;
+  }
+
+  .canvas-meta {
+    margin-bottom: 5px;
+  }
+
+  .speed-control {
+    margin-top: 8px;
+  }
+
+  .shortcuts {
+    display: none;
+  }
+}
