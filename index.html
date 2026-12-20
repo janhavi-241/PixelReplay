@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PixelReplay - 16x16 Pixel Art Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">▣ PIXEL STUDIO</p>
+          <h1>PixelReplay</h1>
+        </div>
+        <div class="status" aria-live="polite">
+          <span id="statusDot" class="status-dot"></span>
+          <span id="statusText">Ready</span>
+        </div>
+      </header>
+
+      <section class="studio" aria-label="Pixel art studio">
+        <aside class="toolbar" aria-label="Drawing tools">
+          <div class="tool-group">
+            <h2>Tools</h2>
+            <div class="tool-buttons">
+              <button id="paintTool" class="tool-button active" type="button" aria-pressed="true" title="Paint brush (P)">
+                <span aria-hidden="true">●</span> Brush
+              </button>
+              <button id="eraserTool" class="tool-button" type="button" aria-pressed="false" title="Eraser (E)">
+                <span aria-hidden="true">◇</span> Eraser
+              </button>
+            </div>
+          </div>
+
+          <div class="tool-group">
+            <h2>Palette</h2>
+            <div id="palette" class="palette" aria-label="Color palette">
+              <button class="color-swatch active" type="button" data-color="#1f2937" style="--swatch: #1f2937" aria-label="Charcoal"></button>
+              <button class="color-swatch" type="button" data-color="#ef4444" style="--swatch: #ef4444" aria-label="Red"></button>
+              <button class="color-swatch" type="button" data-color="#f97316" style="--swatch: #f97316" aria-label="Orange"></button>
+              <button class="color-swatch" type="button" data-color="#eab308" style="--swatch: #eab308" aria-label="Yellow"></button>
+              <button class="color-swatch" type="button" data-color="#22c55e" style="--swatch: #22c55e" aria-label="Green"></button>
+              <button class="color-swatch" type="button" data-color="#14b8a6" style="--swatch: #14b8a6" aria-label="Teal"></button>
+              <button class="color-swatch" type="button" data-color="#3b82f6" style="--swatch: #3b82f6" aria-label="Blue"></button>
+              <button class="color-swatch" type="button" data-color="#a855f7" style="--swatch: #a855f7" aria-label="Purple"></button>
+              <button class="color-swatch" type="button" data-color="#ec4899" style="--swatch: #ec4899" aria-label="Pink"></button>
+              <button class="color-swatch" type="button" data-color="#f8fafc" style="--swatch: #f8fafc" aria-label="White"></button>
+            </div>
+            <label class="custom-color">
+              <span>Custom</span>
+              <input id="customColor" type="color" value="#1f2937" aria-label="Custom color" />
+            </label>
+          </div>
+
+          <div class="tool-group history-group">
+            <h2>History</h2>
+            <div class="history-buttons">
+              <button id="undoButton" type="button" title="Undo (Ctrl+Z)">↶ Undo</button>
+              <button id="redoButton" type="button" title="Redo (Ctrl+Y)">↷ Redo</button>
+            </div>
+          </div>
+        </aside>
+
+        <div class="canvas-panel">
+          <div class="canvas-meta">
+            <span>16 × 16</span>
+            <span id="cellCount">0 pixels</span>
+          </div>
+          <div id="pixelGrid" class="pixel-grid" role="grid" aria-label="16 by 16 pixel drawing grid" data-size="16"></div>
+        </div>
+
+        <aside class="replay-panel" aria-label="Replay controls">
+          <div class="tool-group">
+            <h2>Time-Lapse</h2>
+            <button id="replayButton" class="primary-button" type="button">
+              <span aria-hidden="true">▶</span> Replay
+            </button>
+            <fieldset class="speed-control">
+              <legend>Speed</legend>
+              <div class="speed-buttons">
+                <button type="button" data-speed="1" class="active" aria-pressed="true">1x</button>
+                <button type="button" data-speed="2" aria-pressed="false">2x</button>
+                <button type="button" data-speed="4" aria-pressed="false">4x</button>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="tool-group board-actions">
+            <h2>Board</h2>
+            <button id="clearButton" class="danger-button" type="button">Clear Board</button>
+          </div>
+
+          <div class="shortcuts">
+            <p><kbd>Ctrl</kbd> + <kbd>Z</kbd> Undo</p>
+            <p><kbd>Ctrl</kbd> + <kbd>Y</kbd> Redo</p>
+          </div>
+        </aside>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
