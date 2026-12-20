@@ -18,22 +18,22 @@ Visit `https://pixelreplay-gilt.vercel.app/`.
 ## Screenshot
 
 ### 1. PixelReplay interface
-![PixelReplay interface](screenshots/0.png)
+![PixelReplay interface](Screenshots/0.png)
 
 ### 2. Brush
-![Brush](screenshots/1.png)
+![Brush](Screenshots/1.png)
 
 ### 3. Undo
-![Undo](screenshots/2.png)
+![Undo](Screenshots/2.png)
 
 ### 4. Redo
-![Redo](screenshots/3.png)
+![Redo](Screenshots/3.png)
 
 ### 5. Board Clear
-![Board Clear](screenshots/4.png)
+![Board Clear](Screenshots/4.png)
 
 ### 6. Replaying
-![Replaying](screenshots/5.png)
+![Replaying](Screenshots/5.png)
 
 
 ## Implementation answers
